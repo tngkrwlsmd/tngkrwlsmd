@@ -9,7 +9,7 @@
 
 - [flyExplorer](https://github.com/tngkrwlsmd/flyExplorer) — Windows 파일 관리자 (C++/WinUI 3 · Python)
 - [universal-agent-docs](https://github.com/tngkrwlsmd/universal-agent-docs) — AI 에이전트용 정책 계약·검증기
-- [noise_prediction](https://github.com/tngkrwlsmd/noise_prediction) — 층간소음 분류 CNN+LSTM (다중 71% · 이진 86%)
+- [noise_prediction](https://github.com/tngkrwlsmd/noise_prediction) — 층간소음 분류 CNN+LSTM (다중 71% · 이진 86%) · 멜 스펙트로그램 다음 프레임 예측 LSTM · 위상 반전
 
 ## 논문
 
