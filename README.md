@@ -9,7 +9,8 @@
 
 **프로젝트**
 
-- [flyExplorer](https://github.com/tngkrwlsmd/flyExplorer) — Windows 파일 관리자 (C++/WinUI 3 · Python)
+- [flyExplorer](https://github.com/tngkrwlsmd/flyExplorer) — Windows 파일 관리자 (C++/WinRT · WinUI 3, 개인용 · 비배포)
+  AI 에이전트가 제품 코드를 구현하고, `universal-agent-docs` 정책 계약 · Python 검증 하네스(소스 계약·UIA GUI·픽셀 비교) · 개인 제어 저장소의 Windows VM CI로 exact-SHA 단위 검증·통제
 - [universal-agent-docs](https://github.com/tngkrwlsmd/universal-agent-docs) — AI 에이전트용 정책 계약·검증기
 - [noise_prediction](https://github.com/tngkrwlsmd/noise_prediction) — 층간소음 분류 CNN+LSTM (다중 71% · 이진 86%) · 멜 스펙트로그램 다음 프레임 예측 LSTM · 위상 반전
 
