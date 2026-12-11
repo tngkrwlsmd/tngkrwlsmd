@@ -15,12 +15,10 @@
   - **产品**：C++/WinRT · WinUI 3 · XAML 原生应用
   - **开发与控制**：由本人设计目标、审批边界与控制基础设施，AI 智能体负责实现产品代码，并通过 `universal-agent-docs` 政策契约进行约束
   - **验证**：通过 Python 验证框架（源码契约 · UIA GUI · 像素比对）与个人控制仓库中 Windows VM 的中央 CI，进行 exact-SHA 单位的验证
-- **personal-control-plane** — 基于 AI 的个人系统运维与开发自动化控制平台（个人使用 · 未公开）
-  - **目的与作用**：为减轻执行 AI 提出的命令并回传结果的负担，由本人设计执行结构、工作范围、审批与验证标准，并与 AI 协作实现
-  - **结构**：将 ChatGPT 的工作请求通过 GitHub Actions 传递，在 Windows PC、Windows VM、Linux 的自托管运行器（Self-hosted Runner）上执行。基于 PowerShell · Bash 的一次性远程命令，与已定义输入输出规格的 JSON 结构化运维请求相互区分，按对象分别执行
-  - **与现有工具的区别**：将 AI 的工作请求与实际执行基础设施分离，降低对现有远程控制·智能体工具（Computer use · RDC 等）功能与限额的依赖；以 GitHub Actions 作为通用接口，用代码直接控制与扩展执行对象、规格与验证。从系统诊断、维护到构建、测试都在同一结构中处理，并追踪结果以持续改进
-  - **执行控制与追踪**：对每个请求应用唯一 ID、目标校验与重复执行拦截；通过 Git 提交、SHA-256、Actions 运行日志与结构化结果，将请求与实际执行逐一对照。仅限经批准的任务在受信任的仓库中运行，并区分执行请求的登记与实际工作的完成
-  - **运维与扩展性**：将远程命令用运行器与中央 CI·质量检查用运行器分离，并在 Windows PC、Windows VM、Linux 上验证了各环境同时执行 2 个远程命令。以已登记项目的精确提交 SHA 为基础，用于中央 Windows 构建、测试与 GUI 验证（例：flyExplorer）
+- **personal-control-plane** — Windows 中央 CI 平台（个人使用 · 未公开）
+  - **设计与实现**：由本人设计执行结构、审批范围与验证标准，并与 AI 协作实现
+  - **当前运维**：基于已登记项目的精确提交 SHA 进行构建、测试、GUI 验证及共享策略同步
+  - **开发历程**：实现并验证 Windows、Linux 远程命令和 JSON 结构化请求的执行追踪、防重复与并发执行，随后分离远程控制并转向中央 CI
 - [universal-agent-docs](https://github.com/tngkrwlsmd/universal-agent-docs) — 面向开发智能体的供应商中立政策契约 · 验证器（Apache-2.0）
   - **作用**：以 JSON Schema 定义智能体的计划、执行、风险与审批边界，并通过 Python 验证器与符合性测试强制执行
   - **实际应用**：`flyExplorer` 作为消费方直接接入该政策包（`.agent-policy/`，v0.6.6），以 `test.bat policy` 门禁的方式运行
