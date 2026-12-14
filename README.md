@@ -62,15 +62,6 @@
 - 팀 프로젝트 분류 결과: 다중 분류 약 71%, 이진 분류 약 86%. 다음 프레임 예측은 별도의 회귀 문제이며 실시간 소음 상쇄의 효과를 입증한 결과는 아님
 - [NoiseAiModel](https://github.com/tngkrwlsmd/NoiseAiModel) · [noise_prediction](https://github.com/tngkrwlsmd/noise_prediction) · [noise_separation](https://github.com/tngkrwlsmd/noise_separation) · [lstm](https://github.com/tngkrwlsmd/lstm) · [gru](https://github.com/tngkrwlsmd/gru)
 
-### 전공 및 개발 학습
-
-| 분야 | 저장소 |
-|---|---|
-| Java·자료구조·디자인 패턴 | [java](https://github.com/tngkrwlsmd/java) · [DataStructure](https://github.com/tngkrwlsmd/DataStructure) · [GoF](https://github.com/tngkrwlsmd/GoF) |
-| 네트워크 프로그래밍 | [socket](https://github.com/tngkrwlsmd/socket) — TCP·UDP, 다중 스레드 서버 |
-| 웹 및 백엔드 | [board](https://github.com/tngkrwlsmd/board) · [gallay](https://github.com/tngkrwlsmd/gallay) — Spring Boot·JPA·관계형 DB / [front](https://github.com/tngkrwlsmd/front) — Vue 3 / [web](https://github.com/tngkrwlsmd/web) |
-| Android 앱 | [JMemo](https://github.com/tngkrwlsmd/JMemo) · [AndroidStudioProjects](https://github.com/tngkrwlsmd/AndroidStudioProjects) |
-
 ## 논문
 
 - **제목** 「HSHKD A-Mark: An Audio Classification Model with Hard-Soft Hybrid Knowledge Distillation」
