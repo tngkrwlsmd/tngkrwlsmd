@@ -6,11 +6,14 @@
 
 대학병원에서 의료데이터 구축과 검증 업무를 경험했으며, 개인 프로젝트를 통해 시스템 운영, 업무 자동화, 소프트웨어 개발 및 검증으로 역량을 넓히고 있습니다.
 
-## 경력 및 학력
+## 경력
 
 - **전북대학교병원 전산정보과** (2026.05–2026.10) — Oracle·PostgreSQL 기반 CDW 데이터 처리 및 정합성 검증, OMOP-CDM, K-CURE 암 임상데이터 구축
-- **전주대학교 컴퓨터공학과** 졸업 (2026.02)
+
+## 학력
+
 - 전북대학교사범대학부설고등학교 졸업
+- **전주대학교 컴퓨터공학과** 졸업 (2026.02)
 
 ## 주요 프로젝트
 
@@ -18,17 +21,20 @@
 
 ### 시스템 운영 및 원격제어
 
-**Better Remote Commander (BRC)** — Windows·Linux 원격 관리 및 개발 작업 자동화 (개인 프로젝트)
+**[Better Remote Commander (BRC)](https://github.com/tngkrwlsmd/better-remote-commander)** — 자체 호스팅 원격제어 및 MCP 릴레이 (개인 프로젝트)
 
+- SQLite 기반 자체 호스팅 릴레이에 Windows·Linux·macOS 기기와 컨테이너를 아웃바운드 WebSocket으로 연결하고, `/admin` 관리 화면과 `/auth/clients`·`/auth/apikeys`에서 기기·OAuth 클라이언트·API 키를 관리
+- OAuth 2.0 + PKCE, API 키, 기기별 권한, 감사 기록과 AI용 MCP 도구 10종(기기 목록, 프로젝트 컨텍스트, 검색, 파일 읽기·편집, Git, 명령 실행, 장시간 작업, 검사, 작업 트리)을 제공하며 Windows PowerShell 세션 재사용 지원
 - 기기별 연결 관리, 원격 명령, 파일 조회·수정, Git 상태 확인, 프로젝트 점검, 장시간 작업의 실행 상태 및 결과 추적
-- Linux 클라우드 중계 서버와 Windows·Linux 에이전트를 연결하고 기기 선택, 인증 및 작업 범위를 관리
 - 개인 개발 환경의 운영·진단과 빌드·테스트 작업에 활용
+- 원본: [shahidx0x/better-remote-commander](https://github.com/shahidx0x/better-remote-commander) · MIT
 
 **[ARC KO / arc-custom](https://github.com/tngkrwlsmd/arc-custom)** — Android Remote Control MCP의 한국어·MuMu 호환 수정판
 
-- 공개 원본 프로젝트를 기반으로 한국어 UI, 에뮬레이터 호환, 중계 서버를 통한 기기 연결 및 저장소 접근 권한을 개선
-- GitHub Actions 기반 패치 적용·APK 빌드·필수 테스트·서명·배포 절차와 앱 내 업데이트의 해시·서명 검증 구성
-- [공개 APK 릴리스](https://github.com/tngkrwlsmd/arc-custom/releases) 제공. CI 검사와 실제 스마트폰·에뮬레이터의 동작 검증은 별도 범위로 관리
+- 공개 원본 프로젝트를 기반으로 한국어 UI, 에뮬레이터 호환, ARC Relay를 통한 기기 연결 및 저장소 접근 권한을 개선
+- ARC Relay는 기기 등록 토큰으로 인증해 로컬 HTTP 서버·포트 없이 역방향으로 연결하며, 직접 연결·외부 터널 방식도 지원
+- GitHub Actions 기반 패치 적용·APK 빌드·필수 테스트·서명·배포 절차와 앱 내 업데이트의 해시·서명 검증 구성. Cloudflare Quick Tunnel DNS 검증·재할당과 SHA-256 고정 Maven 캐시·장애조치 포함
+- 최신 릴리스 [v1.14.0.3](https://github.com/tngkrwlsmd/arc-custom/releases/tag/v1.14.0.3) (2026-12-18) · [전체 릴리스](https://github.com/tngkrwlsmd/arc-custom/releases). CI 검사와 실제 스마트폰·에뮬레이터의 동작 검증은 별도 범위로 관리
 - 원본: [Android Remote Control MCP](https://github.com/danielealbano/android-remote-control-mcp) · GPL-3.0-or-later
 
 **personal-control-plane** — Windows 중앙 CI 및 프로젝트 검증 플랫폼 (개인용 · 비공개)
